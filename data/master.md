@@ -200,7 +200,7 @@ Pull from here; never list everything at once. 5-6 rows maximum on a CV.
 | Row | Full inventory |
 |---|---|
 | **Methods** | Regression (incl. log-log OLS elasticity), A/B testing (paired designs, confidence intervals, pre-set effect thresholds), time-series (ARIMA, Prophet, LSTM, Chronos, seasonality decomposition), RFM segmentation, anomaly detection (Z-score, Isolation Forest), event study, Granger causality, model evaluation (MAE, RMSE, MAPE), SHAP explainability |
-| **Programming / stats** | Python (pandas, NumPy, statsmodels, scikit-learn, XGBoost, Optuna, TensorFlow/Keras), SQL (CTEs, window functions), DuckDB, Snowflake SQL, MySQL, SQLite |
+| **Programming / stats** | Python (pandas, NumPy, statsmodels, scikit-learn, XGBoost, Optuna, TensorFlow/Keras, PyTorch), SQL (CTEs, window functions), DuckDB, Snowflake SQL, MySQL, SQLite |
 | **Charts & reporting** | Power BI / DAX, Plotly, Matplotlib, Streamlit dashboards, Jinja2 HTML reports, automated Markdown/KPI reports, Excel, Tally (ERP reporting) |
 | **AI / GenAI** | LLM evaluation and quality gates, guardrails, agentic workflows and multi-agent orchestration, agent harness engineering (validators, receipts, rollback), versioned prompts and releases, RAG (LangChain, FAISS), context engineering, semantic caching and model routing (LLM gateway), LLM cost optimisation, human-in-the-loop design, structured outputs (JSON Schema), local model serving (Ollama, LM Studio), sentence-transformers / MiniLM embeddings, FinBERT / Hugging Face, Gemini, prompt design, intent classification. **Vocabulary rules are in 6a** |
 | **Cloud & data eng.** | Microsoft Azure data platform (FutureLearn coursework), AWS (A/B testing workloads, fundamentals), ETL processes, DWH / star-schema modelling, Snowflake, DuckDB, SQLite, FastAPI, Docker, Kubernetes, REST APIs |
@@ -268,3 +268,5 @@ Short, true, reusable in cover letters and interviews.
 - **Eleven unbroken years** — Nov 2015 to today, across the business, Troika and the MSc. No gaps to explain.
 - **Data-quality instinct** — found and root-caused two silent data losses nobody had noticed.
 - **Builds systems, not scripts** — three automation products currently in flight, with schedulers, persisted state, human-in-the-loop approval and generated documents. See `projects.md` P20–P22.
+
+- PyTorch: Gaurav confirmed on 26 Nov 2026 that he knows it. List it as a skill; do not attach it to a project unless he names one.
