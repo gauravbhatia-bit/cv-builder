@@ -34,12 +34,13 @@ BANNED = [
 VISA = [r"\bvisa\b", r"\bpermit\b", r"residen(ce|cy)", r"work authori[sz]ation", r"blue card",
         r"post-study", r"job.?seeker", r"right to work"]
 # Things CLAUDE.md says never to write (old claims that were wrong or retired).
-FORBIDDEN_IN_CV = ["Croud", "January 2027", "Self-Learning Token", "Data Analyst, Operations"]
+FORBIDDEN_IN_CV = ["Croud", "January 2027", "Self-Learning Token", "Data Analyst, Operations",
+                   "(expected)", "candidate at GISMA", "finishing December 2026", "from December 2026"]
 # Titles, employers and dates must stay exactly as given (STYLE.md, CV rules).
 REQUIRED_IN_CV = [
     "Mar 2024 – Jul 2025", "Nov 2015 – Jan 2024", "Aug 2026 – Present", "Sep 2025 – Dec 2026",
     "Operations & Supply Chain Analyst", "Business Manager", "Data Science Intern", "KnowGuard AI",
-    "Troika International Pvt. Ltd.", "Bhatia Traders", "GISMA", "Civil Engineering", "December 2026",
+    "Troika International Pvt. Ltd.", "Bhatia Traders", "GISMA", "Civil Engineering", "Available full-time",
     "[EMAIL]", "[PHONE]", "../assets/photo.jpg",
 ]
 PAGES = {"templates/base.html": 1, "templates/base-2page.html": 2}

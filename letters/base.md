@@ -20,13 +20,13 @@ Dear [Hiring Team / Ms or Mr Surname],
 
 [WHY] That is why the [Role] position caught my attention.
 
-I came to data through running a business. For eight years I ran Bhatia Traders, handling purchasing, pricing and stock. I taught myself SQL out of interest, and the first project I gave it was my own sales data, which showed I could have cut stockouts by around 15%. That led me to an MSc in Data Science at GISMA in Potsdam, which I finish in December 2026.
+I came to data through running a business. For eight years I ran Bhatia Traders, handling purchasing, pricing and stock. I taught myself SQL out of interest, and the first project I gave it was my own sales data, which showed I could have cut stockouts by around 15%. That led me to an MSc in Data Science at GISMA in Potsdam, which I have now completed.
 
 [PROOF] At KnowGuard AI I ran a paired A/B test that came back positive but below the practical-effect threshold I had set before running it, so I reported it as not worth shipping. I would rather give a team an honest answer than a flattering one.
 
 At Troika International I was handed a 500-unit export order to Lithuania that was close to collapsing on delivery time. I moved it to air freight and renegotiated with the client, and it only worked because logistics, the vendor and the client all pulled the same way. That felt familiar from my football years in the third tier with Lonestar FC in Jammu and Kashmir: the result belongs to the whole side.
 
-I am based in Berlin and available full-time from December 2026. I would be glad to talk about how I can help [Company].
+I am based in Berlin and available full-time. I would be glad to talk about how I can help [Company].
 
 Kind regards,
 Gaurav Bhatia

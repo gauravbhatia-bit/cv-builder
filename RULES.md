@@ -13,7 +13,7 @@ How a job description turns into a CV. Read with `data/master.md` (career),
 4. **Every number on the CV must be traceable** to a README, a dashboard or a report. If a number cannot be shown in an interview, it does not go on. **This bans unprovable numbers, not projects without one** — in-progress work goes on the CV described by its *scope* (sources, geography, window, techniques) in the present tense. Add the number when it exists. See `projects.md` → In-flight.
 5. **Do not claim German above A2** and do not hide it either. It is on the CV as A2, improving.
 6. If an open question in `master.md` section 2 blocks a line, **ask — do not guess**.
-7. **Never mention visa, residence or work-permit status** in a CV, cover letter or outreach email (Gaurav's rule, 30 Oct 2026). Availability is a date ("available from December 2026"), never a permit. This is about not volunteering it in writing: if a form or recruiter asks directly, Gaurav answers that himself and accurately. Never assert anything about his status either way. `check.py` enforces it.
+7. **Never mention visa, residence or work-permit status** in a CV, cover letter or outreach email (Gaurav's rule, 30 Oct 2026). Say availability plainly ("available full-time"), never a permit. This is about not volunteering it in writing: if a form or recruiter asks directly, Gaurav answers that himself and accurately. Never assert anything about his status either way. `check.py` enforces it.
 
 ---
 
@@ -58,7 +58,7 @@ Three lines, roughly 45 words. Formula:
 Rules:
 - Line 1 names the role the JD is hiring for. If they want a Data Analyst, the first words are about analysis, not about AI.
 - Include **one** concrete number. Rotate it to match the role: 91.1% QA score for DA, 6.07% MAPE for DS, 55.7% repricing for BIZ, 4,444 headlines for AI, 26,280 hourly rows for EN.
-- Always end with: `Available full-time in Berlin from December 2026.`
+- Always end with: `Available full-time in Berlin.` (Notice period, only if asked: 2 weeks, `master.md` G15.)
 - Never write "passionate", "motivated", "team player", "results-driven".
 
 ---
@@ -129,7 +129,7 @@ ATS filters on strings, humans read for meaning. Do both:
 - Azure is **FutureLearn coursework**, not production experience. The CV says so. Keep it that way.
 - Most projects are **personal/academic**, not client work. Never imply otherwise. The "Projects" heading does that job.
 - Croud Control is freelance. "Freelance Data Scientist" is the title; do not upgrade it.
-- Thesis is **in progress** until the viva. Say "Thesis:" not "Published".
+- The thesis is finished with the degree (30 Nov 2026). It is not published: say "Thesis:" not "Published".
 
 ---
 
@@ -158,7 +158,7 @@ Based on the full history, these fit beyond the four we agreed:
 | **Commercial / Pricing Analyst** | Strongest unused angle. 8 years running a real P&L, plus elasticity modelling on 15,000 SKUs and an RFM segmentation. Very few analyst candidates have both. | Lead with Bhatia Traders + P1. Reframe Troika as commercial, not just ops. |
 | **Supply Chain / Operations Analyst** | Troika (700+ vendors, 500+ SKUs) + demand forecasting + inventory savings is a clean, coherent story, and the export order proves he has carried a shipment deadline himself. German logistics hires heavily. | Lead with P3 + Troika. Mention the 10% inventory cost cut in the Profile. |
 | **Import/Export, Trade or Logistics Analyst** | New since the walkthrough. India-to-EU export execution, freight-mode economics, customs-facing vendor and client management, and Tally ERP. Berlin and Hamburg both hire for this. | Lead with the Troika export bullet and the 8 years of purchasing. Title the headline "Supply Chain Analyst", not "Data Scientist". |
-| **Energy Market / Power Trading Analyst** | Thesis is literally day-ahead price modelling on EPEX/SMARD. Berlin and Leipzig have a real market for this. | Needs the thesis finished and the long thesis variant. Likely the highest-ceiling path. |
+| **Energy Market / Power Trading Analyst** | Thesis is literally day-ahead price modelling on EPEX/SMARD. Berlin and Leipzig have a real market for this. | Use the long thesis variant. Likely the highest-ceiling path. |
 | **Analytics Engineer** | SQL depth (CTEs, window functions, DuckDB, star schemas) + data quality + CI/CD + Docker. | Would benefit from one dbt project. Currently the gap. |
 | **BI Developer** | Power BI/DAX across Troika, P12 and P11, plus the automated reporting suite. | Ready now. Lowest-friction path to a German role. |
 | **AI Solutions / Forward Deployed Engineer** | P8 and P9 are both full product builds, not notebooks, with FastAPI + Docker + K8s. | Needs the KnowGuard metrics (G7). |
@@ -172,7 +172,7 @@ The job-search automation had stored 526 jobs. Counts only, no postings, in this
 - **112 (21%) scored "strong" or "apply with tailoring"**; 255 were "stretch" and 154 "low".
 - **German is the biggest blocker by far:** 340 of 526 (65%) flag it, though only 10% of ads are written in German. The single biggest lever on his options is his German level, ahead of any CV change.
 - **Volume by role type** (title keywords, a job can count twice): AI/LLM engineer 172, data scientist/ML 126, data analyst/BI 111, working student/intern/trainee 101, analytics/data engineer 44, commercial analyst 19, product/project 12.
-- **Highest hit rate: working student, intern and trainee roles (40% good).** Check each ad: many require current enrolment, and his enrolment ends in December 2026.
+- **Highest hit rate: working student, intern and trainee roles (40% good).** Check each ad: many require current enrolment, and he is no longer enrolled (30 Nov 2026).
 - **Coverage gap:** his most distinctive tracks barely appear. Supply chain 4 jobs, energy 4, commercial 19, because the automation's searches are aimed at data and AI titles. Searching those explicitly is the cheapest way to widen his options. **Done in `job-search-automation` v1.3.0 (30 Oct 2026): released, live once deployed.** It added a title filter and scoring for these families, 6 Arbeitsagentur terms, and XING, Indeed, StepStone and Arbeitnow searches. The new StepStone URLs and Arbeitsagentur terms were not tested against the live sites.
 - Scores cap in the 60s and 70s because of the German deduction, so a "tailoring" verdict is a normal good match, not a weak one.
 
@@ -225,7 +225,7 @@ When a JD asks for something, this is what to reach for. **CV** = may go on the 
 | Customer-facing, service, hospitality | Restaurant management; tutoring; Troika clients | **Letter** (S3, S7) |
 | Teaching, enablement, mentoring, documentation | Maths tutoring; Guru Disha tutor marketplace | **Letter** (S3) |
 | Resilience, discipline, team culture | Third-tier football with Lonestar FC, 2019–2020 | **Letter, always**, one sentence linked to a story (S8). Never a CV line |
-| Relocation, availability | Deliberate exit Jul 2025, available from Dec 2026. **No visa or permit wording, ever** | **CV** one line, **Letter** close (S6) |
+| Relocation, availability | Deliberate exit Jul 2025, available full-time now. **No visa or permit wording, ever** | **CV** one line, **Letter** close (S6) |
 
 Two rules for this table:
 

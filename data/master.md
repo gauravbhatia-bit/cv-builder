@@ -18,7 +18,7 @@ Tags: `[DA]` Data Analyst / BI · `[DS]` Data Scientist / ML · `[AI]` AI / GenA
 | Portfolio | https://gauravbhatia-bit.github.io/ |
 | GitHub | https://github.com/gauravbhatia-bit |
 | LinkedIn | https://www.linkedin.com/in/gauravbhatia-bit/ |
-| Availability | Full-time in Berlin from **December 2026** |
+| Availability | **Available full-time now**, in Berlin (updated 30 Nov 2026). Notice: see G15 |
 | Languages | English (C1), German (A2, improving), Hindi (native) |
 
 ### Headline options (the line under the name — swap per JD)
@@ -36,9 +36,7 @@ Do **not** guess these. Ask before they go on a CV.
 
 None open about his career or documents.
 
-**Also found, not a question:** the task prompts in `job-search-automation` hard-code their own copy of
-his profile, including "full-time from January 2027" in the outreach email template. That disagrees
-with December 2026 here. Fixing it is a decision for him, because that repo drives live scheduled tasks.
+**Updated 30 Nov 2026:** he has finished his studies and is available full-time now (G15). The job-search automations were updated to match on the same day.
 
 ### Resolved — do not re-ask
 
@@ -46,11 +44,12 @@ with December 2026 here. Fixing it is a decision for him, because that repo driv
 |---|---|---|
 | G13 | **Visa, residence and work-permit status are never mentioned in any document.** Not volunteered, not asserted either way. The old skill said his document allows work until 30 March 2027, which conflicts with a December 2026 permit start; that conflict is left unresolved because the rule makes it irrelevant to documents. If a form asks directly, Gaurav answers it | Gaurav, 30 Oct 2026 |
 | G14 | **The "junior engineer roles in civil-engineering companies" in the old skill are not real.** Never add them. They are a second reason to retire that skill | Gaurav, 30 Oct 2026 |
-| G1 | MSc runs **Sep 2025 – Dec 2026 (expected)**, GISMA **Potsdam** | Gaurav, confirmed 30 Oct 2026 |
+| G1 | MSc ran **Sep 2025 – Dec 2026**, GISMA **Potsdam**, now completed | Gaurav, confirmed 30 Oct 2026, completion 30 Nov 2026 |
 | G2 | **There is no 2015–2020 gap.** Bhatia Traders ran **Nov 2015 – Jan 2024**. The pre-2020 roles on the hospitality CVs were *concurrent side ventures*, not separate employment — see section 4 | Gaurav, career walkthrough 30 Oct 2026 |
 | G3 | **Croud Control (Croudie Network)** — registered on the marketplace, **no projects delivered yet. Off the CV.** See section 4 | Gaurav, 30 Oct 2026 |
 | G6 | **Troika International Pvt. Ltd., Panchkula, India** — permanent, full-time, **Mar 2024 – Jul 2025** | Gaurav, 30 Oct 2026 |
-| G11 | **Available from December 2026.** Permit and thesis both clear by then | Gaurav, 30 Oct 2026 |
+| G11 | ~~Available from December 2026~~ Replaced by G15 | Gaurav, 30 Oct 2026 |
+| G15 | **Studies finished, degree obtained, available full-time now.** He currently works with a startup (KnowGuard AI) and needs **2 weeks' notice** whenever that is asked for. Do not add the notice period to every document; use it when a form or employer asks for notice or a start date | Gaurav, 30 Nov 2026 |
 | G12 | KnowGuard hours, pay and team split: **Gaurav declined to put these on the CV.** Do not ask again and do not infer them | Gaurav, 30 Oct 2026 |
 | G8 | Deloitte Data Analytics **Job Simulation** (Deloitte/Forage, 07/2026) and Introduction to Cloud Infrastructure: Describe Cloud Concepts (Microsoft, 07/2026) | DKB CV, Sep 2026 |
 | G9 | LinkedIn is **linkedin.com/in/gauravbhatia-bit** | Most recent CV and repo READMEs |
@@ -75,7 +74,7 @@ are still wrong and still must not be used.
 ## 3. Education
 
 **GISMA University of Applied Sciences** — Potsdam, Germany
-*MSc Data Science, AI & Digital Business* — Sep 2025 – Dec 2026 (expected)
+*MSc Data Science, AI & Digital Business* — Sep 2025 – Dec 2026. **Completed, degree obtained** (Gaurav, 30 Nov 2026). Write "graduate", never "candidate" or "student"
 
 Relevant modules: M507 Methods of Prediction, M508 Big Data Analytics, Machine Learning, NLP, Agile Project Work
 

@@ -44,7 +44,7 @@ Four paragraphs, under one page, ~300 words.
 | **1 — The hook** | Why this company, specifically. The honest sentence from step 1. Never "I am writing to apply for…". |
 | **2 — The proof** | Story one, told with the number in it. This is the paragraph that gets him the interview. |
 | **3 — The person** | Story two. What it says about how he works. Tie it to something the JD actually asked for. **The football sentence lives here**, hung on this story. |
-| **4 — The close** | Based in Berlin, available from December 2026. One line, no pleading. **Never mention visa, permit or residence status** (Gaurav's rule, 30 Oct 2026). |
+| **4 — The close** | Based in Berlin, available full-time. One line, no pleading. **Never mention visa, permit or residence status** (Gaurav's rule, 30 Oct 2026). |
 
 ### 4. Guardrails
 
@@ -199,7 +199,7 @@ story; the self-teaching came first and is the more interesting half.
 ### S6 · Choosing to leave, and the move to Germany
 
 **The facts** — He ended the Troika role in July 2025 deliberately, took a short break, moved to
-Germany, and started the MSc at GISMA in September 2025. He is available from December 2026.
+Germany, and started the MSc at GISMA in September 2025. He has since completed the degree and is available full-time now.
 
 **What it proves** — Deliberate, not displaced. The two-month gap in 2025 is a planned relocation,
 not an unexplained one.
@@ -212,7 +212,7 @@ permit or residence status, in any document.** Gaurav's rule, 30 Oct 2026. If an
 a recruiter asks directly, he answers it himself, accurately; the rule is only about not volunteering
 it in writing.
 
-> *Starting point.* I am based in Berlin and available full-time from December 2026.
+> *Starting point.* I am based in Berlin and available full-time.
 
 ---
 
@@ -287,7 +287,7 @@ repeatedly, unpaid, before anyone was paying him to care.
 **Reach for it when** the JD is energy, utilities, CleanTech, grid, trading, or any German company
 where the energy transition is part of the business.
 
-**The limit** — The thesis is **in progress** until the viva. Write "Thesis:", never "published"
+**The limit** — The thesis is finished with the degree but not published. Write "Thesis:", never "published"
 or "research I completed".
 
 > *Starting point.* I did not arrive at energy through this job posting. My thesis models how the

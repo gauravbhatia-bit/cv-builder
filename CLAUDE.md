@@ -150,5 +150,5 @@ When Gaurav mentions a new job, project, repo or metric, write it down **in the 
 - Shorten "Deloitte Data Analytics Job Simulation" to "Deloitte Data Analytics".
 - Re-add **Croud Control** as a job. He is registered on the marketplace with nothing delivered. `master.md` §4 says why.
 - Put **SQL** in a Troika bullet, or **Power BI** in a Bhatia Traders bullet. Neither is true. `master.md` §4 says why.
-- Write "January 2027" as the availability. It is **December 2026**.
+- Give a future start date ("from December 2026", "January 2027") or call him a student or candidate. He has finished the MSc and is **available full-time now** (`master.md` G15).
 - Mention his visa, residence or work-permit status in any document. Never volunteer it, never assert it.
