@@ -53,7 +53,7 @@ Never write any of these, in a CV or a letter:
 - Carry **2–3 relevant achievements** with concrete examples. `COVER-LETTER-BUILDER.md` holds the
   stories; this file governs how they are written.
 - Vary sentence length. Conversational-professional.
-- **Under 300 words** unless he asks otherwise.
+- **Under 500 words** unless he asks otherwise.
 - Close with a confident, polite call to action.
 
 ---

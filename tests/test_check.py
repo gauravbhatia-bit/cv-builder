@@ -23,7 +23,7 @@ assert check.visible_text(page).split() == ["Cut", "40%"]
 assert check.letter_problems(GOOD) == []
 assert "no football sentence (always required)" in check.letter_problems("Dear team, hello")
 assert "contains an em dash" in check.letter_problems(GOOD + " — and more")
-assert any("words, limit" in p for p in check.letter_problems(GOOD + " word" * 300))
+assert any("words, limit" in p for p in check.letter_problems(GOOD + " word" * check.LETTER_WORD_LIMIT))
 assert any("banned phrase" in p for p in check.letter_problems(GOOD + " I am a team player"))
 assert any("unresolved" in p for p in check.letter_problems(GOOD + " [WHY]"))
 assert check.letter_problems(GOOD + " [WHY]", is_base=True) == []  # the base letter keeps its markers

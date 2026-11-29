@@ -37,7 +37,7 @@ the bank below using `RULES.md` §10.
 
 ### 3. Structure
 
-Four paragraphs, under one page, ~300 words.
+Four paragraphs, under one page, under 500 words.
 
 | Paragraph | Job |
 |---|---|
@@ -62,7 +62,7 @@ Four paragraphs, under one page, ~300 words.
 
 ## The story bank
 
-Nine stories. Each has the facts, what it proves, when to reach for it, and a starting paragraph —
+Ten stories. Each has the facts, what it proves, when to reach for it, and a starting paragraph —
 **a starting point to rewrite per JD, never to paste**. A pasted paragraph reads worse than none.
 
 ---
@@ -244,10 +244,15 @@ proven in the projects; claiming it at Troika is the one thing that would make t
 **Gaurav's rule, 30 Oct 2026: football goes in every cover letter.** It gives the letter a human
 touch, and a sportsperson reads as someone who works well in a team. The skill is in *how*.
 
-**The facts, and nothing beyond them** — 2019 to 2020, a break inside the Bhatia Traders years to
-play in the **third tier of the Indian football league** with **Lonestar FC, Jammu and Kashmir**.
-No captaincy, no titles, no "professional career". Third tier, one club, a season-ish. Say exactly
-that.
+**The facts, and nothing beyond them** — 2018 to 2020, took a deliberate career break to play
+professional football in India as a midfielder in competitive leagues. This was a calculated choice,
+not a gap: he stepped away from business to pursue something he wanted to test. No captaincy, no
+titles, no "professional career" narrative. Say exactly that: the years, the break, the sport, the level.
+
+**What it proves** — He makes deliberate choices, including ones that cost him. Competitive football
+under pressure teaches real-time decision-making, coordination with teammates, and accountability for
+outcomes that belong to the whole side. Lived discipline and tactical thinking, not a metaphor. And
+he is willing to step away from certainty to learn.
 
 **How to use it: one sentence, never its own paragraph, always tied to something in the letter.**
 A football line that stands alone reads like decoration. Hung on a real example it becomes
@@ -255,11 +260,11 @@ evidence. Pick the link that matches the JD:
 
 | The JD stresses | Link football to | Example wording |
 |---|---|---|
-| Teamwork, cross-functional work, stakeholders | The Lithuania export order (S1), which needed logistics, the vendor and the client to pull together | "That felt familiar from my football years in the third tier with Lonestar FC in Jammu and Kashmir: the result belongs to the whole side." |
-| Rigour, process, preparation | The A/B test with the threshold set in advance (S4) | "Football taught me to prepare for the match I will actually play, and the threshold was my version of that." |
-| Pressure, deadlines, resilience | The export order under a delivery deadline (S1) | "I had played under pressure before, in the third tier of Indian football, so a delivery deadline did not rattle me." |
-| Relocating, adapting, starting over | The move to Germany (S6) | "I had already left home once to play with Lonestar FC in Jammu and Kashmir, so starting again in Berlin was less daunting." |
-| Startup, ownership, self-driven | The side ventures (S3) | "I took a year out to play third-tier football because I wanted to find out if I could. The ventures came from the same instinct." |
+| Teamwork, cross-functional work, stakeholders | The Lithuania export order (S1) | "That felt familiar from my 2018–2020 years playing football — the result belongs to the whole side, and my performance depends on theirs." |
+| Rigour, process, preparation | The A/B test (S4) | "Football taught me to prepare for the match I will actually play, and the threshold was my version of that." |
+| Pressure, deadlines, resilience | The export order under deadline (S1) | "I had played under pressure before, in competitive Indian football, so a delivery deadline does not rattle me." |
+| Calculated risk, deliberate choices | The move to Germany (S6) or ventures (S3) | "I took a deliberate step away to play competitive football because I needed to test what I was capable of. That same instinct drives how I pick my next role." |
+| Coming back with new perspective | Returning to data after the break | "I came back from that break with a clearer sense of what I wanted to build, which is why I pursued data and these projects." |
 
 **The limits.**
 - **The interpretive part is his voice, not a fact.** "Taught me" and "felt familiar" are claims about
@@ -270,8 +275,9 @@ evidence. Pick the link that matches the JD:
 - It pairs with the `berlin-football-analystics` repo, which is deliberately **not** listed as a
   CV project; if an interviewer picks the football up, the repo is a fun follow-up, not a credential.
 
-> *Starting point.* Before any of this I spent a year playing in the third tier of the Indian
-> football league with Lonestar FC in Jammu and Kashmir. [Then one linking sentence from the table.]
+> *Starting point.* Between 2018 and 2020, I took a deliberate career break to play professional football
+> in India as a midfielder. It was a calculated choice to step back and learn something competitive
+> and different. [Then one linking sentence from the table that fits the JD.]
 
 ---
 
@@ -297,6 +303,33 @@ or "research I completed".
 
 ---
 
+### S10 · Investing, trading, and quantitative finance knowledge
+
+**The facts** — Self-directed learning since 2024, parallel with data science studies. Knowledge of
+equities, ETFs, mutual funds, and forex markets. Understanding of portfolio construction, risk
+assessment, asset allocation, correlation, volatility, and hedging. Applies quantitative approaches
+to market analysis and position sizing in personal portfolio management.
+
+**What it proves** — The quantitative mindset extends beyond data science into financial decision-making.
+He thinks in terms of risk, returns, and tradeoffs. He understands that numbers have real cost when
+decisions are wrong. He is comfortable with uncertainty and hedging rather than binary calls.
+
+**Reach for it when** the JD involves fintech, quantitative finance, portfolio analytics, trading
+systems, risk management, or finance-focused data roles. Use for companies building investment
+platforms, robo-advisors, or trading infrastructure. Also relevant when the JD emphasizes 
+risk-adjusted returns or multi-factor analysis.
+
+**The limit** — This is knowledge and personal practice, not professional experience. Lead with the
+quantitative thinking, not the portfolio size or returns. Do not make specific investment recommendations
+or claim expertise beyond what the facts support. Keep it to one or two sentences in a letter.
+
+> *Starting point.* I have spent the last year learning how markets move — building personal portfolios
+> with ETFs and forex, understanding correlation and hedging, thinking through position sizing and
+> risk-adjusted returns. It is the same quantitative lens I bring to data work: every decision has a
+> downside, so you measure it before you decide.
+
+---
+
 ## Picking in practice
 
 | Company type | Story one (proof) | Story two (person) |
@@ -308,6 +341,8 @@ or "research I completed".
 | Logistics / supply chain | S1 export order | S7 stakeholders |
 | Corporate / bank / insurer | S4 A/B test | S7 stakeholders |
 | Research-leaning / ML team | S4 A/B test | S5 self-taught |
+| Fintech / trading / quant | S10 investing | S4 A/B test (rigour) |
+| Risk management / portfolio analytics | S10 investing | S7 stakeholders |
 | Any junior role, background queried | S5 self-taught | S2 eight years |
 
-Close every letter with S6 in one line. **Football (S8) goes in every letter**, as one sentence linked to the story it fits best, per the table in S8.
+Close every letter with S6 in one line. **Football (S8) goes in every letter**, as one sentence linked to the story it fits best, per the table in S8. For finance roles where S10 is story one, consider adding a second sentence on investing if space allows; otherwise the rigor link is stronger than the football link for those applications.

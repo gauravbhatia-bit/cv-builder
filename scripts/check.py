@@ -49,7 +49,7 @@ PAGES.update({f"roles/{p.name}": 2 for p in sorted((ROOT / "roles").glob("*.html
 ROLE_CV_COUNT = 8
 # The photo is public on purpose (Gaurav, 30 Oct 2026). It is the only image allowed in the repo.
 PUBLIC_PHOTO = "assets/photo.jpg"
-LETTER_WORD_LIMIT = 300
+LETTER_WORD_LIMIT = 500
 PHONE = re.compile(r"\+\d{2}[ \d]{9,}")
 EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+")
 EMAIL_OK = {"noreply@anthropic.com", "example@example.com"}

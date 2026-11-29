@@ -65,7 +65,7 @@ Rules:
 
 ## 4. Bullet budget
 
-**Two-page CV (the default):** start from `templates/base-2page.html`, which already holds the full experience bullets and the project set in priority order. Tailor by reordering projects so the JD's three strongest come first, swapping the weakest for a better match, and trimming bullets that do not serve this JD. It must still land on exactly two pages, never spilling onto a third.
+**Two-page CV (the default):** start from `templates/base-2page.html`, which already holds the full experience bullets and the project set in priority order. Tailor by reordering projects so the JD's strongest come first, and trimming bullets that do not serve this JD. It must still land on exactly two pages, never spilling onto a third. Show **3–6 projects** depending on space: prioritize depth (2–3 bullets per project) over breadth. The thesis always stays. Never go to three pages.
 
 **One-page CV (only on request), fits reliably:**
 

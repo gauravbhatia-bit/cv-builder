@@ -113,7 +113,7 @@ The rules in this repo are enforced by `scripts/check.py`, not by good intention
 - an em dash or banned phrase in a CV or letter (`STYLE.md`)
 - a number on a CV that appears in neither `master.md` nor `projects.md` (every number must be traceable)
 - a changed job title, employer or date, or a retired claim ("Croud", "January 2027")
-- a cover letter over 300 words, with a leftover `[WHY]` marker, or **without the football sentence**
+- a cover letter over 500 words, with a leftover `[WHY]` marker, or **without the football sentence**
 - a contact detail in any tracked file, or a tracked PDF, `private/` file or image (the one exception is the public `assets/photo.jpg`)
 - a duplicate or broken project ID, or a CV that renders to the wrong page count (`--render`)
 

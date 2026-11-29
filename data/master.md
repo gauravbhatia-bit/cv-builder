@@ -88,6 +88,27 @@ Thesis variants (pick by audience):
 
 ---
 
+## 3.5 Sports & Leadership Background
+
+**Professional football (soccer)** — Career break, India, 2018–2020
+- Took deliberate career break to play as a midfielder in competitive Indian football leagues
+- Team sport requiring real-time decision-making, coordination under pressure, and accountability to teammates
+- Demonstrates discipline, tactical thinking, resilience, and the habit of prioritizing the collective outcome over individual metrics
+
+*Use in cover letters:* Link to teamwork, decision-making under pressure, collaborative problem-solving, and calculated risk-taking when the JD mentions team dynamics, cross-functional work, leadership potential, or deliberate career breaks.
+
+## 3.6 Investment & Trading Knowledge
+
+**Self-directed learning:** 2024–Present (parallel with data science studies)
+- Interest in equities, ETFs, mutual funds, and forex markets
+- Knowledge of portfolio construction, risk assessment, and asset allocation principles
+- Follows quantitative approaches to market analysis and position sizing
+- Understands correlation, volatility, and hedging concepts from both theory and personal portfolio management
+
+*Use in cover letters:* Link to quantitative thinking, risk management, and market-driven decision-making when the JD involves fintech, quantitative finance, risk management, portfolio analytics, or trading systems. Especially relevant for finance-focused roles or companies building investment platforms.
+
+---
+
 ## 4. Experience — bullet superset
 
 Each role lists more bullets than will ever fit. Pick 2-4 per role, highest-relevance first.
@@ -129,6 +150,8 @@ logistics department, vendors, clients and internal stakeholders.
 - `[BIZ]` Rescued a stalled **₹2.75M export order** — 500 meditation chairs to a client in Lithuania — by moving the shipment from sea cargo to **air freight** to hold the delivery window, and renegotiating terms with the client
 - `[BIZ]` Ran that order **end to end as its sole owner** — handed the whole project, went to the manufacturer in person to source and book it, costed it at ₹5,500/unit, arranged freight and carried the client through to delivery
 - `[BIZ]` Worked directly with operations and supply-chain stakeholders to turn recurring questions into standing reports
+- `[BIZ]` Helped get the company's products out to its retail-shop customers across the country, working with the logistics department on domestic dispatch *(Gaurav, 25 Nov 2026)*
+- `[BIZ]` Handled export shipments alongside the Lithuania order *(Gaurav, 25 Nov 2026: export experience only, no imports; no more detail given, do not add specifics or numbers)*
 
 > **Why the title changed.** It used to read "Data Analyst, Operations & Supply Chain". Gaurav's own
 > description of the work is inventory and demand monitoring, BI reporting and stakeholder
