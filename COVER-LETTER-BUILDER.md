@@ -244,11 +244,10 @@ proven in the projects; claiming it at Troika is the one thing that would make t
 **Gaurav's rule, 30 Oct 2026: football goes in every cover letter.** It gives the letter a human
 touch, and a sportsperson reads as someone who works well in a team. The skill is in *how*.
 
-**The facts, and nothing beyond them** — he played professional football in India as a midfielder, in the
-third tier (Lonestar FC, Jammu & Kashmir), in short spells: about three months in 2018, then again in
-2019, while also working. **It was not a career break and not a gap; never write "career break", "took a
-break" or "2018 to 2020".** No captaincy, no titles, no "professional career" narrative. Say exactly
-that: the sport, the level, that it was alongside work.
+**The facts, and nothing beyond them** — he has played professional football in India as a midfielder, in the
+third tier (Lonestar FC, Jammu & Kashmir). **No years and no durations in the letter, and never "career
+break" or "took a break"** (his rule, 7 Dec 2026). No captaincy, no titles, no "professional career"
+narrative. Say exactly that: the sport and the level.
 
 **What it proves** — He makes deliberate choices, including ones that cost him. Competitive football
 under pressure teaches real-time decision-making, coordination with teammates, and accountability for
@@ -263,7 +262,7 @@ evidence. Pick the link that matches the JD:
 | Teamwork, cross-functional work, stakeholders | The Lithuania export order (S1) | "That felt familiar from my time playing football — the result belongs to the whole side, and my performance depends on theirs." |
 | Rigour, process, preparation | The A/B test (S4) | "Football taught me to prepare for the match I will actually play, and the threshold was my version of that." |
 | Pressure, deadlines, resilience | The export order under deadline (S1) | "I had played under pressure before, in competitive Indian football, so a delivery deadline does not rattle me." |
-| Calculated risk, deliberate choices | The move to Germany (S6) or ventures (S3) | "I played professional football in India alongside my work because I wanted to test what I was capable of at a competitive level. That same instinct drives how I pick my next role." |
+| Calculated risk, deliberate choices | The move to Germany (S6) or ventures (S3) | "I have played professional football in India because I wanted to test what I was capable of at a competitive level. That same instinct drives how I pick my next role." |
 
 **The limits.**
 - **The interpretive part is his voice, not a fact.** "Taught me" and "felt familiar" are claims about
@@ -274,8 +273,8 @@ evidence. Pick the link that matches the JD:
 - It pairs with the `berlin-football-analystics` repo, which is deliberately **not** listed as a
   CV project; if an interviewer picks the football up, the repo is a fun follow-up, not a credential.
 
-> *Starting point.* Alongside my work I played professional football in India as a midfielder, in the third
-> tier, in short spells in 2018 and 2019. [Then one linking sentence from the table that fits the JD.]
+> *Starting point.* I have played professional football in India, as a midfielder in the third tier.
+> [Then one linking sentence from the table that fits the JD.]
 
 ---
 

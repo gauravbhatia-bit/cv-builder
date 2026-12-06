@@ -90,8 +90,8 @@ Thesis variants (pick by audience):
 
 ## 3.5 Sports & Leadership Background
 
-**Professional football (soccer)** — India, short spells in 2018 and 2019, alongside work
-- Played as a midfielder in the third tier of Indian football (Lonestar FC, Jammu & Kashmir): about three months in 2018, then again in 2019, while also working. **Not a career break and not "2018–2020": never describe it as either** (Gaurav, 7 Dec 2026)
+**Professional football (soccer)** — India
+- Played professional football as a midfielder in the third tier of Indian football (Lonestar FC, Jammu & Kashmir). **No years, no durations, and never a "career break"**: just say he has played professional football (Gaurav, 7 Dec 2026)
 - Team sport requiring real-time decision-making, coordination under pressure, and accountability to teammates
 - Demonstrates discipline, tactical thinking, resilience, and the habit of prioritizing the collective outcome over individual metrics
 
@@ -194,8 +194,8 @@ logistics department, vendors, clients and internal stakeholders.
 
 ### Not on the CV, but keep for interviews
 
-- **Football, short spells in 2018 and 2019** (about three months in 2018, then again in 2019, Gaurav 7 Dec 2026). Played professional football in the
-  **third tier of the Indian football league** with Lonestar FC, Jammu & Kashmir, alongside work during the Bhatia Traders years. It was **not a career break**. **Always goes in
+- **Football** (Gaurav 7 Dec 2026: no years, no durations, never a career break). Played professional football in the
+  **third tier of the Indian football league** with Lonestar FC, Jammu & Kashmir. **Always goes in
   cover letters** (Gaurav's rule, 30 Oct 2026): one sentence, linked to a relevant story, see
   `COVER-LETTER-BUILDER.md` S8. Not a CV line. Also a strong answer to "tell me something about
   yourself", and it reads well in Germany where semi-professional sport is respected. There is no gap to explain. It pairs with the
