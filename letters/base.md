@@ -24,7 +24,7 @@ I came to data through running a business. For eight years I ran Bhatia Traders,
 
 [PROOF] At KnowGuard AI I ran a paired A/B test that came back positive but below the practical-effect threshold I had set before running it, so I reported it as not worth shipping. I would rather give a team an honest answer than a flattering one.
 
-At Troika International I was handed a 500-unit export order to Lithuania that was close to collapsing on delivery time. I moved it to air freight and renegotiated with the client, and it only worked because logistics, the vendor and the client all pulled the same way. That felt familiar from my football years in the third tier with Lonestar FC in Jammu and Kashmir: the result belongs to the whole side.
+At Troika International I was handed a 500-unit export order to Lithuania that was close to collapsing on delivery time. I moved it to air freight and renegotiated with the client, and it only worked because logistics, the vendor and the client all pulled the same way. That felt familiar from playing professional football in the third tier with Lonestar FC in Jammu and Kashmir: the result belongs to the whole side.
 
 I am based in Berlin and available full-time. I would be glad to talk about how I can help [Company].
 

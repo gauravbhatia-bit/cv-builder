@@ -90,12 +90,12 @@ Thesis variants (pick by audience):
 
 ## 3.5 Sports & Leadership Background
 
-**Professional football (soccer)** — Career break, India, 2018–2020
-- Took deliberate career break to play as a midfielder in competitive Indian football leagues
+**Professional football (soccer)** — India, short spells in 2018 and 2019, alongside work
+- Played as a midfielder in the third tier of Indian football (Lonestar FC, Jammu & Kashmir): about three months in 2018, then again in 2019, while also working. **Not a career break and not "2018–2020": never describe it as either** (Gaurav, 7 Dec 2026)
 - Team sport requiring real-time decision-making, coordination under pressure, and accountability to teammates
 - Demonstrates discipline, tactical thinking, resilience, and the habit of prioritizing the collective outcome over individual metrics
 
-*Use in cover letters:* Link to teamwork, decision-making under pressure, collaborative problem-solving, and calculated risk-taking when the JD mentions team dynamics, cross-functional work, leadership potential, or deliberate career breaks.
+*Use in cover letters:* Link to teamwork, decision-making under pressure, collaborative problem-solving, and calculated risk-taking when the JD mentions team dynamics, cross-functional work or leadership potential.
 
 ## 3.6 Investment & Trading Knowledge
 
@@ -194,12 +194,11 @@ logistics department, vendors, clients and internal stakeholders.
 
 ### Not on the CV, but keep for interviews
 
-- **Football, 2019–2020.** Took a break inside the Bhatia Traders years to play in the
-  **third tier of the Indian football league** with Lonestar FC, Jammu & Kashmir. **Always goes in
+- **Football, short spells in 2018 and 2019** (about three months in 2018, then again in 2019, Gaurav 7 Dec 2026). Played professional football in the
+  **third tier of the Indian football league** with Lonestar FC, Jammu & Kashmir, alongside work during the Bhatia Traders years. It was **not a career break**. **Always goes in
   cover letters** (Gaurav's rule, 30 Oct 2026): one sentence, linked to a relevant story, see
   `COVER-LETTER-BUILDER.md` S8. Not a CV line. Also a strong answer to "tell me something about
-  yourself", it reads well in Germany where semi-professional sport is respected, and it explains
-  any dip in the 2019–2020 business period if one ever comes up. It pairs with the
+  yourself", and it reads well in Germany where semi-professional sport is respected. There is no gap to explain. It pairs with the
   `berlin-football-analystics` repo if a conversation turns that way.
 - **Mathematics tutoring**, part-time, across the Bhatia Traders years. Feeds the Guru Disha venture
   story. Only worth raising for teaching, enablement or customer-facing roles.

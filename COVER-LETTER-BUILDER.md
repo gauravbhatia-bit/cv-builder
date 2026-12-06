@@ -244,15 +244,15 @@ proven in the projects; claiming it at Troika is the one thing that would make t
 **Gaurav's rule, 30 Oct 2026: football goes in every cover letter.** It gives the letter a human
 touch, and a sportsperson reads as someone who works well in a team. The skill is in *how*.
 
-**The facts, and nothing beyond them** — 2018 to 2020, took a deliberate career break to play
-professional football in India as a midfielder in competitive leagues. This was a calculated choice,
-not a gap: he stepped away from business to pursue something he wanted to test. No captaincy, no
-titles, no "professional career" narrative. Say exactly that: the years, the break, the sport, the level.
+**The facts, and nothing beyond them** — he played professional football in India as a midfielder, in the
+third tier (Lonestar FC, Jammu & Kashmir), in short spells: about three months in 2018, then again in
+2019, while also working. **It was not a career break and not a gap; never write "career break", "took a
+break" or "2018 to 2020".** No captaincy, no titles, no "professional career" narrative. Say exactly
+that: the sport, the level, that it was alongside work.
 
 **What it proves** — He makes deliberate choices, including ones that cost him. Competitive football
 under pressure teaches real-time decision-making, coordination with teammates, and accountability for
-outcomes that belong to the whole side. Lived discipline and tactical thinking, not a metaphor. And
-he is willing to step away from certainty to learn.
+outcomes that belong to the whole side. Lived discipline and tactical thinking, not a metaphor.
 
 **How to use it: one sentence, never its own paragraph, always tied to something in the letter.**
 A football line that stands alone reads like decoration. Hung on a real example it becomes
@@ -260,11 +260,10 @@ evidence. Pick the link that matches the JD:
 
 | The JD stresses | Link football to | Example wording |
 |---|---|---|
-| Teamwork, cross-functional work, stakeholders | The Lithuania export order (S1) | "That felt familiar from my 2018–2020 years playing football — the result belongs to the whole side, and my performance depends on theirs." |
+| Teamwork, cross-functional work, stakeholders | The Lithuania export order (S1) | "That felt familiar from my time playing football — the result belongs to the whole side, and my performance depends on theirs." |
 | Rigour, process, preparation | The A/B test (S4) | "Football taught me to prepare for the match I will actually play, and the threshold was my version of that." |
 | Pressure, deadlines, resilience | The export order under deadline (S1) | "I had played under pressure before, in competitive Indian football, so a delivery deadline does not rattle me." |
-| Calculated risk, deliberate choices | The move to Germany (S6) or ventures (S3) | "I took a deliberate step away to play competitive football because I needed to test what I was capable of. That same instinct drives how I pick my next role." |
-| Coming back with new perspective | Returning to data after the break | "I came back from that break with a clearer sense of what I wanted to build, which is why I pursued data and these projects." |
+| Calculated risk, deliberate choices | The move to Germany (S6) or ventures (S3) | "I played professional football in India alongside my work because I wanted to test what I was capable of at a competitive level. That same instinct drives how I pick my next role." |
 
 **The limits.**
 - **The interpretive part is his voice, not a fact.** "Taught me" and "felt familiar" are claims about
@@ -275,9 +274,8 @@ evidence. Pick the link that matches the JD:
 - It pairs with the `berlin-football-analystics` repo, which is deliberately **not** listed as a
   CV project; if an interviewer picks the football up, the repo is a fun follow-up, not a credential.
 
-> *Starting point.* Between 2018 and 2020, I took a deliberate career break to play professional football
-> in India as a midfielder. It was a calculated choice to step back and learn something competitive
-> and different. [Then one linking sentence from the table that fits the JD.]
+> *Starting point.* Alongside my work I played professional football in India as a midfielder, in the third
+> tier, in short spells in 2018 and 2019. [Then one linking sentence from the table that fits the JD.]
 
 ---
 
