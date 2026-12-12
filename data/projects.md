@@ -47,6 +47,7 @@ A CV shows **3, at most 4**. Pick by tag match to the JD.
 | P22 | **ParetoGate** — cost-aware LLM gateway | AI DS | FastAPI, MiniLM, scikit-learn, SQLite semantic cache, Ollama/LM Studio, code graph | 86,416 → 11,351 input tokens on a frozen 25-task suite, all reviewed changes passing (80.8% modelled cost cut) | **private** |
 | P23 | Bhatia Traders SQL Inventory Alerts | DA BIZ | MySQL (CASE, JOINs, UPDATE) | Automated 20% low-stock alerts with reorder recommendations | `bhatia_traders_inventory_alert_system` |
 | P24 | Agent Evaluation Harness — fin-agent-eval | AI | LangGraph, Gemini, FastAPI, Streamlit, Docker, Terraform, GitHub Actions | 50 golden test cases, LLM-as-judge audit (Cohen's κ), decision/tool/consistency metrics, quality gate CI, deployed on Render | `fin-agent-eval` |
+| P25 | Call-Centre Staffing Forecast | DA DS BIZ | BigQuery SQL, Looker Studio, Prophet, statsmodels (Holt-Winters, SARIMA), XGBoost, Erlang C, python-pptx | 440,849 real calls; Prophet 26.4% MAPE vs 36.1% naive; 7-model rolling backtest; Erlang C staffing → move ~6 agent-hours/day, no new hires | `call-center-staffing-forecast` |
 
 Repo URL = `https://github.com/gauravbhatia-bit/<repo>`
 
@@ -307,6 +308,11 @@ Two bullets max per project. Lead with the number.
 
 **P23 Bhatia Traders SQL Inventory Alerts**
 - Built MySQL queries (CASE, JOINs, UPDATE) that raise automated low-stock alerts at a 20% threshold with reorder recommendations for a sauces and condiments business
+
+**P25 Call-Centre Staffing Forecast** *(built, Dec 2026)*
+- Analysed 440,849 real bank call-centre calls in BigQuery SQL (window functions, LEAD, APPROX_QUANTILES) and a Looker Studio KPI dashboard: 24.6% abandonment, 35% answered within 60 s, top 1% of customers making 33% of calls
+- Forecast daily call volume with Prophet (26.4% MAPE vs 36.1% for a naive baseline) and compared 7 models (Holt-Winters, SARIMA, XGBoost, baselines) in a rolling-origin backtest, reporting forecast bias as well as accuracy
+- Turned the forecast into agents per hour with Erlang C and 30% shrinkage: peaks were 2-3 agents short while total hours matched need (134 vs 127), so recommended moving ~6 agent-hours a day, tested by a 4-week pilot with guardrails, instead of hiring
 
 > **Tense matters on these three.** P20 and P22 are in progress — "Building", "Designing".
 > P21 is built — "Built". Do not write a past-tense completion claim for work still running, and

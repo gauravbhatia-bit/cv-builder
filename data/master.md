@@ -220,11 +220,11 @@ Pull from here; never list everything at once. 5-6 rows maximum on a CV.
 
 | Row | Full inventory |
 |---|---|
-| **Methods** | Regression (incl. log-log OLS elasticity), A/B testing (paired designs, confidence intervals, pre-set effect thresholds), time-series (ARIMA, Prophet, LSTM, Chronos, seasonality decomposition), RFM segmentation, anomaly detection (Z-score, Isolation Forest), event study, Granger causality, model evaluation (MAE, RMSE, MAPE), SHAP explainability |
-| **Programming / stats** | Python (pandas, NumPy, statsmodels, scikit-learn, XGBoost, Optuna, TensorFlow/Keras, PyTorch), SQL (CTEs, window functions), DuckDB, Snowflake SQL, MySQL, SQLite |
-| **Charts & reporting** | Power BI / DAX, Plotly, Matplotlib, Streamlit dashboards, Jinja2 HTML reports, automated Markdown/KPI reports, Excel, Tally (ERP reporting) |
+| **Methods** | Regression (incl. log-log OLS elasticity), A/B testing (paired designs, confidence intervals, pre-set effect thresholds), time-series (ARIMA, SARIMA, Holt-Winters/ETS, Prophet, LSTM, Chronos, seasonality decomposition, rolling-origin backtesting, forecast bias), RFM segmentation, anomaly detection (Z-score, Isolation Forest), event study, Granger causality, model evaluation (MAE, RMSE, MAPE), SHAP explainability, workforce planning (Erlang C, service level, shrinkage), contact-centre KPIs (ASA, P90 wait, abandon rate, AHT, repeat contacts / FCR proxy) |
+| **Programming / stats** | Python (pandas, NumPy, statsmodels, scikit-learn, XGBoost, Optuna, TensorFlow/Keras, PyTorch), SQL (CTEs, window functions), Google BigQuery, DuckDB, Snowflake SQL, MySQL, SQLite |
+| **Charts & reporting** | Power BI / DAX, Looker Studio (Data Studio), Plotly, Matplotlib, Streamlit dashboards, Jinja2 HTML reports, automated Markdown/KPI reports, Excel, Tally (ERP reporting) |
 | **AI / GenAI** | LLM evaluation and quality gates, guardrails, agentic workflows and multi-agent orchestration, agent harness engineering (validators, receipts, rollback), versioned prompts and releases, RAG (LangChain, FAISS), context engineering, semantic caching and model routing (LLM gateway), LLM cost optimisation, human-in-the-loop design, structured outputs (JSON Schema), local model serving (Ollama, LM Studio), sentence-transformers / MiniLM embeddings, FinBERT / Hugging Face, Gemini, prompt design, intent classification. **Vocabulary rules are in 6a** |
-| **Cloud & data eng.** | Microsoft Azure data platform (FutureLearn coursework), AWS (A/B testing workloads, fundamentals), ETL processes, DWH / star-schema modelling, Snowflake, DuckDB, SQLite, FastAPI, Docker, Kubernetes, REST APIs |
+| **Cloud & data eng.** | Microsoft Azure data platform (FutureLearn coursework), AWS (A/B testing workloads, fundamentals), ETL processes, DWH / star-schema modelling, Google BigQuery, Snowflake, DuckDB, SQLite, FastAPI, Docker, Kubernetes, REST APIs |
 | **Ways of working** | Git/GitHub, GitHub Actions CI/CD, Docker, documented and reproducible pipelines, Agile (Scrum, Kanban), Jira, requirements management, stakeholder communication |
 | **Languages** | English (C1), German (A2, actively improving), Hindi (native) |
 
