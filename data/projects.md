@@ -48,6 +48,7 @@ A CV shows **3, at most 4**. Pick by tag match to the JD.
 | P23 | Bhatia Traders SQL Inventory Alerts | DA BIZ | MySQL (CASE, JOINs, UPDATE) | Automated 20% low-stock alerts with reorder recommendations | `bhatia_traders_inventory_alert_system` |
 | P24 | Agent Evaluation Harness — fin-agent-eval | AI | LangGraph, Gemini, FastAPI, Streamlit, Docker, Terraform, GitHub Actions | 50 golden test cases, LLM-as-judge audit (Cohen's κ), decision/tool/consistency metrics, quality gate CI, deployed on Render | `fin-agent-eval` |
 | P25 | Call-Centre Staffing Forecast | DA DS BIZ | BigQuery SQL, Looker Studio, Prophet, statsmodels (Holt-Winters, SARIMA), XGBoost, Erlang C, python-pptx | 440,849 real calls; Prophet 26.4% MAPE vs 36.1% naive; 7-model rolling backtest; Erlang C staffing → move ~6 agent-hours/day, no new hires | `call-center-staffing-forecast` |
+| P26 | Margin Leak Scan (B2B pricing) | DA DS BIZ | Python, pandas, NumPy, Matplotlib, robust statistics (median, MAD) | Synthetic export of 21,906 lines, 150 customers; found 13 of 14 planted quote-gap customers and 10 of 10 discount-creep customers, no false alarms; price check flagged 100% of creep lines vs ~3% of normal lines (last quarter) | `margin-leak-scan` |
 
 Repo URL = `https://github.com/gauravbhatia-bit/<repo>`
 
@@ -313,6 +314,11 @@ Two bullets max per project. Lead with the number.
 - Analysed 440,849 real bank call-centre calls in BigQuery SQL (window functions, LEAD, APPROX_QUANTILES) and a Looker Studio KPI dashboard: 24.6% abandonment, 35% answered within 60 s, top 1% of customers making 33% of calls
 - Forecast daily call volume with Prophet (26.4% MAPE vs 36.1% for a naive baseline) and compared 7 models (Holt-Winters, SARIMA, XGBoost, baselines) in a rolling-origin backtest, reporting forecast bias as well as accuracy
 - Turned the forecast into agents per hour with Erlang C and 30% shrinkage: peaks were 2-3 agents short while total hours matched need (134 vs 127), so recommended moving ~6 agent-hours a day, tested by a 4-week pilot with guardrails, instead of hiring
+
+**P26 Margin Leak Scan** *(built, Dec 2026; synthetic data with planted leaks)*
+- Built a margin-leak scan for B2B pricing on one synthetic invoice export (21,906 lines, 150 customers): eight data-quality checks first, then a price corridor (median discount per segment and order size from a baseline year), quote-to-invoice gap by sales rep (median/MAD baseline) and discount-creep detection
+- Gave every flag an evidence packet (finding, euros per year, consistency, exact invoice lines, recommendation) and scored the scan against the planted leaks: 13 of 14 gap customers and 10 of 10 creep customers found, no false alarms
+- Added a quote price check from the same corridor: on the last quarter it flagged 100% of the lines of creep customers and about 3% of normal customers' lines. Plain statistics, no model; stated that real data has no answer key
 
 > **Tense matters on these three.** P20 and P22 are in progress — "Building", "Designing".
 > P21 is built — "Built". Do not write a past-tense completion claim for work still running, and
